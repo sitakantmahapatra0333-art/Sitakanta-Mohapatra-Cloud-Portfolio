@@ -1,0 +1,152 @@
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background: #f5f7fb;
+}
+
+/* Navigation */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #0b1f3a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #4da6ff;
+}
+
+/* Home */
+header {
+    background: linear-gradient(135deg, #0b1f3a, #1261a0);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    color: #7dd3fc;
+    margin-bottom: 20px;
+}
+
+header p {
+    max-width: 750px;
+    margin: 10px auto;
+}
+
+header a {
+    color: #7dd3fc;
+}
+
+/* Sections */
+section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #1261a0;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #4da6ff;
+    padding-bottom: 8px;
+}
+
+section h3 {
+    color: #0b1f3a;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+/* Skills */
+#skills p {
+    background: #eef6ff;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #1261a0;
+    border-radius: 8px;
+}
+
+/* Project */
+article {
+    margin-bottom: 25px;
+}
+
+article p {
+    margin: 10px 0;
+}
+
+article ul {
+    padding-left: 25px;
+}
+
+/* Lists */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* Links */
+a {
+    color: #1261a0;
+}
+
+a:hover {
+    color: #0b1f3a;
+}
+
+/* Footer */
+footer {
+    background: #0b1f3a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    section {
+        margin: 20px 10px;
+        padding: 25px;
+    }
+}
